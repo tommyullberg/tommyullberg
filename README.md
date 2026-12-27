@@ -24,6 +24,19 @@ I am a Senior Frontend and Full-Stack Developer with 25+ years of experience bui
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/tommyullberg/fluid-arcade">
+        <img src="https://raw.githubusercontent.com/tommyullberg/fluid-arcade/main/docs/screenshots/00-showcase-collage.png" alt="Fluid Arcade Showcase Collage" width="100%" />
+      </a>
+      <h4><a href="https://github.com/tommyullberg/fluid-arcade">Fluid Arcade</a> &mdash; Interactive Web Games Portfolio</h4>
+      <p>Four playable web games (Prism Tetris, Mercury Merge, Harpan Solitaire, and Blackjack 21) unified by a liquid glass UI shell, isolated dynamic game engines (Three.js / React Three Fiber WebGL, Matter.js 2D physics, CSS 3D cards), procedural Web Audio API sound synthesis, 97 Jest + 12 Playwright E2E tests, 100% type coverage, and tag-gated Vercel CI/CD.</p>
+      <p>
+        <a href="https://fluid-arcade.vercel.app/"><strong>Live Demo</strong></a> &middot;
+        <a href="https://github.com/tommyullberg/fluid-arcade"><strong>Source Code</strong></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/tommyullberg/folio-market">
         <img src="https://raw.githubusercontent.com/tommyullberg/folio-market/main/docs/screenshots/folio-showcase.png" alt="Folio Market Showcase" width="100%" />
@@ -54,7 +67,7 @@ I am a Senior Frontend and Full-Stack Developer with 25+ years of experience bui
 ### Core Stack
 
 **Frontend & UI/UX**  
-`TypeScript` &middot; `React 19` &middot; `Next.js 16` &middot; `Tailwind CSS v4` &middot; `UI/UX Design` &middot; `WCAG / Accessibility` &middot; `Mobile-First` &middot; `Design Systems` &middot; `Redux Toolkit` &middot; `TanStack Query` &middot; `Zod` &middot; `Motion` &middot; `shadcn/ui` &middot; `Bootstrap` &middot; `Vite`
+`TypeScript` &middot; `React 19` &middot; `Next.js 16` &middot; `Tailwind CSS v4` &middot; `UI/UX Design` &middot; `WCAG / Accessibility` &middot; `Mobile-First` &middot; `Design Systems` &middot; `Three.js` &middot; `WebGL` &middot; `Matter.js` &middot; `Web Audio API` &middot; `Redux Toolkit` &middot; `TanStack Query` &middot; `Zod` &middot; `Motion` &middot; `shadcn/ui` &middot; `Bootstrap` &middot; `Vite`
 
 **Backend & Databases**  
 `Node.js` &middot; `PostgreSQL` &middot; `MySQL` &middot; `Relational & NoSQL Databases` &middot; `Prisma` &middot; `Drizzle ORM` &middot; `REST APIs` &middot; `SQL` &middot; `Java` &middot; `Spring Boot`
