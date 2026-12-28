@@ -14,31 +14,34 @@ Open to **Frontend** or **Full-Stack Developer** roles (Remote or Hybrid, up to 
 
 ---
 
-### About Me
+## About Me
 
 I am a Senior Frontend and Full-Stack Developer with 25+ years of experience building clean, accessible, and strictly typed web applications from database schema to polished UI — with a strong eye for visual design, UI/UX craftsmanship, Mobile-First responsive layouts, and Web Accessibility (WCAG). My primary stack centers on TypeScript, React, and Next.js paired with PostgreSQL, MySQL, Java, automated testing, and containerized CI/CD workflows. I actively leverage AI-assisted development workflows — guiding, reviewing, and refactoring generated code under strict engineering standards: zero-warning linting, 100% type coverage, automated test suites, and clean architecture.
 
 ---
 
-### Featured Projects
+## Featured Projects
 
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <h4><a href="https://github.com/tommyullberg/next-booking-cms">NextBooking CMS</a> &mdash; Modular Headless CMS &amp; Direct-Booking Engine (Work in Progress)</h4>
+      <h3><a href="https://github.com/tommyullberg/next-booking-cms">NextBooking CMS</a></h3>
+      <p><strong><em>Modular Headless CMS &amp; Direct-Booking Engine (Work in Progress)</em></strong></p>
       <a href="https://github.com/tommyullberg/next-booking-cms">
         <img src="https://raw.githubusercontent.com/tommyullberg/next-booking-cms/main/docs/screenshots/00-showcase-collage.png" alt="NextBooking CMS Showcase Collage" width="100%" />
       </a>
-      <p>Monorepo multi-site CMS and direct-booking engine built with Next.js 16, React 19, TypeScript, PostgreSQL 18, Prisma 7, Tailwind CSS v4, and NextAuth v4. Features a shared core package powering isolated client sites, inline bilingual Tiptap v3 rich-text editing with smart page-ID links and DOMPurify sanitization, flexible-date availability search, seasonal pricing year-calendars, two-way iCal sync, RBAC, and 198 unit tests.</p>
+      <p>Monorepo multi-site CMS and direct-booking engine built with Next.js 16, React 19, TypeScript, PostgreSQL 18, Prisma 7, Tailwind CSS v4, and NextAuth v4. Features a shared core package powering isolated client sites, inline bilingual Tiptap v3 rich-text editing with smart page-ID links and DOMPurify sanitization, AI-assisted translation with automatic link localization, 6-language public visitor i18n, flexible-date availability search, seasonal pricing year-calendars, iCal calendar sync, RBAC, and 243 unit tests.</p>
       <p>
         <a href="https://github.com/tommyullberg/next-booking-cms"><strong>Source Code</strong></a> &middot;
         <a href="https://github.com/tommyullberg/next-booking-cms/blob/main/docs/architecture.md"><strong>Architecture Docs</strong></a>
       </p>
+      <br />
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h4><a href="https://github.com/tommyullberg/folio-market">Folio Market</a> &mdash; Full-Stack E-Commerce Storefront</h4>
+      <h3><a href="https://github.com/tommyullberg/folio-market">Folio Market</a></h3>
+      <p><strong><em>Full-Stack E-Commerce Storefront</em></strong></p>
       <a href="https://github.com/tommyullberg/folio-market">
         <img src="https://raw.githubusercontent.com/tommyullberg/folio-market/main/docs/screenshots/folio-showcase.png" alt="Folio Market Showcase" width="100%" />
       </a>
@@ -47,11 +50,13 @@ I am a Senior Frontend and Full-Stack Developer with 25+ years of experience bui
         <a href="https://folio-market.vercel.app/"><strong>Live Demo</strong></a> &middot;
         <a href="https://github.com/tommyullberg/folio-market"><strong>Source Code</strong></a>
       </p>
+      <br />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/tommyullberg/fluid-arcade">Fluid Arcade</a> &mdash; Interactive Web Games Portfolio</h4>
+      <h3><a href="https://github.com/tommyullberg/fluid-arcade">Fluid Arcade</a></h3>
+      <p><strong><em>Interactive Web Games Portfolio</em></strong></p>
       <a href="https://github.com/tommyullberg/fluid-arcade">
         <img src="https://raw.githubusercontent.com/tommyullberg/fluid-arcade/main/docs/screenshots/00-showcase-collage.png" alt="Fluid Arcade Showcase Collage" width="100%" />
       </a>
@@ -60,9 +65,11 @@ I am a Senior Frontend and Full-Stack Developer with 25+ years of experience bui
         <a href="https://fluid-arcade.vercel.app/"><strong>Live Demo</strong></a> &middot;
         <a href="https://github.com/tommyullberg/fluid-arcade"><strong>Source Code</strong></a>
       </p>
+      <br />
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/tommyullberg/movie-search">Movie Search</a> &mdash; TMDB Discovery App</h4>
+      <h3><a href="https://github.com/tommyullberg/movie-search">Movie Search</a></h3>
+      <p><strong><em>TMDB Discovery App</em></strong></p>
       <a href="https://github.com/tommyullberg/movie-search">
         <img src="https://raw.githubusercontent.com/tommyullberg/movie-search/main/docs/images/v2-showcase.png" alt="Movie Search Showcase" width="100%" />
       </a>
@@ -71,13 +78,14 @@ I am a Senior Frontend and Full-Stack Developer with 25+ years of experience bui
         <a href="https://tommyullberg.github.io/movie-search/"><strong>Live Demo</strong></a> &middot;
         <a href="https://github.com/tommyullberg/movie-search"><strong>Source Code</strong></a>
       </p>
+      <br />
     </td>
   </tr>
 </table>
 
 ---
 
-### Core Stack
+## Core Stack
 
 **Frontend & UI/UX**  
 `TypeScript` &middot; `React 19` &middot; `Next.js 16` &middot; `Tailwind CSS v4` &middot; `UI/UX Design` &middot; `WCAG / Accessibility` &middot; `Mobile-First` &middot; `Design Systems` &middot; `Tiptap` &middot; `Zustand` &middot; `Radix UI` &middot; `next-intl` &middot; `Three.js` &middot; `WebGL` &middot; `Matter.js` &middot; `Web Audio API` &middot; `Redux Toolkit` &middot; `TanStack Query` &middot; `Zod` &middot; `Motion` &middot; `shadcn/ui` &middot; `Bootstrap` &middot; `Vite`
