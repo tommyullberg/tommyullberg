@@ -25,19 +25,19 @@ I am a Senior Frontend and Full-Stack Developer with 25+ years of experience bui
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://github.com/tommyullberg/fluid-arcade">
-        <img src="https://raw.githubusercontent.com/tommyullberg/fluid-arcade/main/docs/screenshots/00-showcase-collage.png" alt="Fluid Arcade Showcase Collage" width="100%" />
+      <a href="https://github.com/tommyullberg/next-booking-cms">
+        <img src="https://raw.githubusercontent.com/tommyullberg/next-booking-cms/main/docs/screenshots/00-showcase-collage.png" alt="NextBooking CMS Showcase Collage" width="100%" />
       </a>
-      <h4><a href="https://github.com/tommyullberg/fluid-arcade">Fluid Arcade</a> &mdash; Interactive Web Games Portfolio</h4>
-      <p>Four playable web games (Prism Tetris, Mercury Merge, Harpan Solitaire, and Blackjack 21) unified by a liquid glass UI shell, isolated dynamic game engines (Three.js / React Three Fiber WebGL, Matter.js 2D physics, CSS 3D cards), procedural Web Audio API sound synthesis, 97 Jest + 12 Playwright E2E tests, 100% type coverage, and tag-gated Vercel CI/CD.</p>
+      <h4><a href="https://github.com/tommyullberg/next-booking-cms">NextBooking CMS</a> &mdash; Modular Headless CMS &amp; Direct-Booking Engine (Work in Progress)</h4>
+      <p>Monorepo multi-site CMS and direct-booking engine built with Next.js 16, React 19, TypeScript, PostgreSQL 18, Prisma 7, Tailwind CSS v4, and NextAuth v4. Features a shared core package powering isolated client sites, inline bilingual Tiptap v3 rich-text editing with smart page-ID links and DOMPurify sanitization, flexible-date availability search, seasonal pricing year-calendars, two-way iCal sync, RBAC, and 198 unit tests.</p>
       <p>
-        <a href="https://fluid-arcade.vercel.app/"><strong>Live Demo</strong></a> &middot;
-        <a href="https://github.com/tommyullberg/fluid-arcade"><strong>Source Code</strong></a>
+        <a href="https://github.com/tommyullberg/next-booking-cms"><strong>Source Code</strong></a> &middot;
+        <a href="https://github.com/tommyullberg/next-booking-cms/blob/main/docs/architecture.md"><strong>Architecture Docs</strong></a>
       </p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <a href="https://github.com/tommyullberg/folio-market">
         <img src="https://raw.githubusercontent.com/tommyullberg/folio-market/main/docs/screenshots/folio-showcase.png" alt="Folio Market Showcase" width="100%" />
       </a>
@@ -46,6 +46,19 @@ I am a Senior Frontend and Full-Stack Developer with 25+ years of experience bui
       <p>
         <a href="https://folio-market.vercel.app/"><strong>Live Demo</strong></a> &middot;
         <a href="https://github.com/tommyullberg/folio-market"><strong>Source Code</strong></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/tommyullberg/fluid-arcade">
+        <img src="https://raw.githubusercontent.com/tommyullberg/fluid-arcade/main/docs/screenshots/00-showcase-collage.png" alt="Fluid Arcade Showcase Collage" width="100%" />
+      </a>
+      <h4><a href="https://github.com/tommyullberg/fluid-arcade">Fluid Arcade</a> &mdash; Interactive Web Games Portfolio</h4>
+      <p>Four playable web games (Prism Tetris, Mercury Merge, Harpan Solitaire, and Blackjack 21) unified by a liquid glass UI shell, isolated dynamic game engines (Three.js / React Three Fiber WebGL, Matter.js 2D physics, CSS 3D cards), procedural Web Audio API sound synthesis, 97 Jest + 12 Playwright E2E tests, 100% type coverage, and tag-gated Vercel CI/CD.</p>
+      <p>
+        <a href="https://fluid-arcade.vercel.app/"><strong>Live Demo</strong></a> &middot;
+        <a href="https://github.com/tommyullberg/fluid-arcade"><strong>Source Code</strong></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -67,13 +80,13 @@ I am a Senior Frontend and Full-Stack Developer with 25+ years of experience bui
 ### Core Stack
 
 **Frontend & UI/UX**  
-`TypeScript` &middot; `React 19` &middot; `Next.js 16` &middot; `Tailwind CSS v4` &middot; `UI/UX Design` &middot; `WCAG / Accessibility` &middot; `Mobile-First` &middot; `Design Systems` &middot; `Three.js` &middot; `WebGL` &middot; `Matter.js` &middot; `Web Audio API` &middot; `Redux Toolkit` &middot; `TanStack Query` &middot; `Zod` &middot; `Motion` &middot; `shadcn/ui` &middot; `Bootstrap` &middot; `Vite`
+`TypeScript` &middot; `React 19` &middot; `Next.js 16` &middot; `Tailwind CSS v4` &middot; `UI/UX Design` &middot; `WCAG / Accessibility` &middot; `Mobile-First` &middot; `Design Systems` &middot; `Tiptap` &middot; `Zustand` &middot; `Radix UI` &middot; `next-intl` &middot; `Three.js` &middot; `WebGL` &middot; `Matter.js` &middot; `Web Audio API` &middot; `Redux Toolkit` &middot; `TanStack Query` &middot; `Zod` &middot; `Motion` &middot; `shadcn/ui` &middot; `Bootstrap` &middot; `Vite`
 
 **Backend & Databases**  
-`Node.js` &middot; `PostgreSQL` &middot; `MySQL` &middot; `Relational & NoSQL Databases` &middot; `Prisma` &middot; `Drizzle ORM` &middot; `REST APIs` &middot; `SQL` &middot; `Java` &middot; `Spring Boot`
+`Node.js` &middot; `PostgreSQL` &middot; `MySQL` &middot; `Relational & NoSQL Databases` &middot; `Prisma` &middot; `Drizzle ORM` &middot; `NextAuth` &middot; `REST APIs` &middot; `SQL` &middot; `Java` &middot; `Spring Boot`
 
 **DevOps & Quality**  
-`CI/CD` &middot; `Docker` &middot; `GitHub Actions` &middot; `Azure` &middot; `Bicep (IaC)` &middot; `Vitest` &middot; `Jest` &middot; `Playwright` &middot; `React Testing Library` &middot; `MSW` &middot; `Oxlint` &middot; `Linux / Bash` &middot; `Vercel` &middot; `Neon`
+`CI/CD` &middot; `Docker` &middot; `GitHub Actions` &middot; `Turborepo` &middot; `Azure` &middot; `Bicep (IaC)` &middot; `Vitest` &middot; `Jest` &middot; `Playwright` &middot; `React Testing Library` &middot; `MSW` &middot; `Oxlint` &middot; `Linux / Bash` &middot; `Vercel` &middot; `Neon`
 
 **AI & Tooling**  
 `GitHub Copilot` &middot; `Google Gemini` &middot; `Antigravity IDE` &middot; `Agentic Workflows` &middot; `VS Code` &middot; `IntelliJ IDEA`
