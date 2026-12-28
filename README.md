@@ -25,10 +25,10 @@ I am a Senior Frontend and Full-Stack Developer with 25+ years of experience bui
 <table>
   <tr>
     <td colspan="2" valign="top">
+      <h4><a href="https://github.com/tommyullberg/next-booking-cms">NextBooking CMS</a> &mdash; Modular Headless CMS &amp; Direct-Booking Engine (Work in Progress)</h4>
       <a href="https://github.com/tommyullberg/next-booking-cms">
         <img src="https://raw.githubusercontent.com/tommyullberg/next-booking-cms/main/docs/screenshots/00-showcase-collage.png" alt="NextBooking CMS Showcase Collage" width="100%" />
       </a>
-      <h4><a href="https://github.com/tommyullberg/next-booking-cms">NextBooking CMS</a> &mdash; Modular Headless CMS &amp; Direct-Booking Engine (Work in Progress)</h4>
       <p>Monorepo multi-site CMS and direct-booking engine built with Next.js 16, React 19, TypeScript, PostgreSQL 18, Prisma 7, Tailwind CSS v4, and NextAuth v4. Features a shared core package powering isolated client sites, inline bilingual Tiptap v3 rich-text editing with smart page-ID links and DOMPurify sanitization, flexible-date availability search, seasonal pricing year-calendars, two-way iCal sync, RBAC, and 198 unit tests.</p>
       <p>
         <a href="https://github.com/tommyullberg/next-booking-cms"><strong>Source Code</strong></a> &middot;
@@ -38,10 +38,10 @@ I am a Senior Frontend and Full-Stack Developer with 25+ years of experience bui
   </tr>
   <tr>
     <td colspan="2" valign="top">
+      <h4><a href="https://github.com/tommyullberg/folio-market">Folio Market</a> &mdash; Full-Stack E-Commerce Storefront</h4>
       <a href="https://github.com/tommyullberg/folio-market">
         <img src="https://raw.githubusercontent.com/tommyullberg/folio-market/main/docs/screenshots/folio-showcase.png" alt="Folio Market Showcase" width="100%" />
       </a>
-      <h4><a href="https://github.com/tommyullberg/folio-market">Folio Market</a> &mdash; Full-Stack E-Commerce Storefront</h4>
       <p>Full-stack fashion and lifestyle webshop backed by PostgreSQL 17 (2,840 products &amp; 7,132 reviews), Drizzle ORM, faceted URL-synced search, Redux Toolkit cart/wishlist persistence, transactional checkout, Motion animations, and 67 Vitest + MSW tests at 100% type coverage.</p>
       <p>
         <a href="https://folio-market.vercel.app/"><strong>Live Demo</strong></a> &middot;
@@ -51,10 +51,10 @@ I am a Senior Frontend and Full-Stack Developer with 25+ years of experience bui
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h4><a href="https://github.com/tommyullberg/fluid-arcade">Fluid Arcade</a> &mdash; Interactive Web Games Portfolio</h4>
       <a href="https://github.com/tommyullberg/fluid-arcade">
         <img src="https://raw.githubusercontent.com/tommyullberg/fluid-arcade/main/docs/screenshots/00-showcase-collage.png" alt="Fluid Arcade Showcase Collage" width="100%" />
       </a>
-      <h4><a href="https://github.com/tommyullberg/fluid-arcade">Fluid Arcade</a> &mdash; Interactive Web Games Portfolio</h4>
       <p>Four playable web games (Prism Tetris, Mercury Merge, Harpan Solitaire, and Blackjack 21) unified by a liquid glass UI shell, isolated dynamic game engines (Three.js / React Three Fiber WebGL, Matter.js 2D physics, CSS 3D cards), procedural Web Audio API sound synthesis, 97 Jest + 12 Playwright E2E tests, 100% type coverage, and tag-gated Vercel CI/CD.</p>
       <p>
         <a href="https://fluid-arcade.vercel.app/"><strong>Live Demo</strong></a> &middot;
@@ -62,10 +62,10 @@ I am a Senior Frontend and Full-Stack Developer with 25+ years of experience bui
       </p>
     </td>
     <td width="50%" valign="top">
+      <h4><a href="https://github.com/tommyullberg/movie-search">Movie Search</a> &mdash; TMDB Discovery App</h4>
       <a href="https://github.com/tommyullberg/movie-search">
         <img src="https://raw.githubusercontent.com/tommyullberg/movie-search/main/docs/images/v2-showcase.png" alt="Movie Search Showcase" width="100%" />
       </a>
-      <h4><a href="https://github.com/tommyullberg/movie-search">Movie Search</a> &mdash; TMDB Discovery App</h4>
       <p>Responsive movie, cast &amp; crew discovery app built with React 19, TypeScript, Vite, TanStack Query, Zod, React Hook Form, Tailwind CSS v4, and shadcn/ui, featuring bookmarkable URL filters, streaming provider lookup, and smooth animations.</p>
       <p>
         <a href="https://tommyullberg.github.io/movie-search/"><strong>Live Demo</strong></a> &middot;
